@@ -26,5 +26,5 @@ A fast, multithreaded TCP port scanner written in Python 3. Designed for educati
 Clone the repository to your local machine:
 
 ```bash
-git clone [https://github.com/your-username/port-scanner.git](https://github.com/your-username/port-scanner.git)
+git clone [https://github.com/seigfri3d/port-scanner.git](https://github.com/your-username/port-scanner.git)
 cd port-scanner
